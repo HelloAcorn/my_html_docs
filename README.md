@@ -13,11 +13,13 @@
 글쓰기 화면에서 HTML 블록을 추가하고 아래 코드를 붙여넣습니다.
 
 ```html
-<style>.html-doc iframe{display:block!important;width:100%!important;height:min(900px,178vw)!important;max-height:none!important;border:0!important}</style>
+<style>.html-doc{container-type:inline-size}.html-doc iframe{display:block!important;width:100%!important;height:min(900px,178vw)!important;max-height:none!important;border:0!important}@container (min-width:855px){.html-doc iframe{height:56.25cqw!important}}</style>
 <div class="html-doc"><iframe src="https://helloacorn.github.io/my_html_docs/rag/" width="100%" height="900"></iframe></div>
 ```
 
 높이를 `<iframe style="...">`에 직접 적으면 안 됩니다. 티스토리가 저장할 때 iframe의 `style`과 `title`을 지웁니다. 위 코드처럼 `<style>`로 따로 적으면 남습니다. (2026-12-25 확인)
+
+글이 들어가는 칸이 좁으면 세로 화면, 855px보다 넓으면 가로 화면으로 나옵니다. `@container`가 붙은 부분이 넓을 때 높이를 맞춰 줍니다.
 
 ## 새 자료 추가하기
 
