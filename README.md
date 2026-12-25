@@ -1,0 +1,34 @@
+# my_html_docs
+
+티스토리 글에 넣는 HTML 자료를 모아 두는 저장소입니다. 글마다 폴더를 하나씩 만들고, 그 안에 `index.html`을 둡니다.
+
+## 자료 목록
+
+| 폴더 | 내용 | 주소 |
+|---|---|---|
+| `rag` | RAG가 이루어지는 과정 (클릭해서 넘기는 6장면) | https://helloacorn.github.io/my_html_docs/rag/ |
+
+## 티스토리에 넣기
+
+글쓰기 화면에서 HTML 블록을 추가하고 아래 코드를 붙여넣습니다.
+
+```html
+<iframe src="https://helloacorn.github.io/my_html_docs/rag/" title="RAG가 이루어지는 과정"
+  style="width:100%;height:min(900px,178vw);border:0"></iframe>
+```
+
+## 새 자료 추가하기
+
+1. 영문 이름으로 폴더를 만들고 `index.html`을 넣습니다. 예: `embedding/index.html`
+2. 커밋하고 1~2분쯤 기다리면 `https://helloacorn.github.io/my_html_docs/폴더이름/`으로 열립니다.
+3. 위 코드에서 `src` 주소와 `title`만 바꿔 티스토리에 넣습니다.
+
+## 주의할 점
+
+- 이미 글에 넣은 폴더는 이름을 바꾸거나 지우지 않습니다. 글에서 자료가 보이지 않게 됩니다.
+- 파일을 수정하면 그 자료를 넣은 글에도 바뀐 내용이 나옵니다.
+- 공개 저장소이므로 비밀번호, API 키, 회사 자료는 올리지 않습니다.
+
+## 글꼴
+
+`rag`에는 Galmuri(Lee Minseo)와 Pretendard(Kil Hyung-jin)에서 쓰인 글자만 추려 넣었습니다. 두 글꼴 모두 SIL Open Font License 1.1을 따릅니다.
