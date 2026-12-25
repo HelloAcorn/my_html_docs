@@ -13,15 +13,17 @@
 글쓰기 화면에서 HTML 블록을 추가하고 아래 코드를 붙여넣습니다.
 
 ```html
-<iframe src="https://helloacorn.github.io/my_html_docs/rag/" title="RAG가 이루어지는 과정"
-  style="width:100%;height:min(900px,178vw);border:0"></iframe>
+<style>.html-doc iframe{display:block!important;width:100%!important;height:min(900px,178vw)!important;max-height:none!important;border:0!important}</style>
+<div class="html-doc"><iframe src="https://helloacorn.github.io/my_html_docs/rag/" width="100%" height="900"></iframe></div>
 ```
+
+높이를 `<iframe style="...">`에 직접 적으면 안 됩니다. 티스토리가 저장할 때 iframe의 `style`과 `title`을 지웁니다. 위 코드처럼 `<style>`로 따로 적으면 남습니다. (2026-12-25 확인)
 
 ## 새 자료 추가하기
 
 1. 영문 이름으로 폴더를 만들고 `index.html`을 넣습니다. 예: `embedding/index.html`
 2. 커밋하고 1~2분쯤 기다리면 `https://helloacorn.github.io/my_html_docs/폴더이름/`으로 열립니다.
-3. 위 코드에서 `src` 주소와 `title`만 바꿔 티스토리에 넣습니다.
+3. 위 코드에서 `src` 주소만 바꿔 티스토리에 넣습니다.
 
 ## 주의할 점
 
