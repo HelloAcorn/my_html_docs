@@ -6,7 +6,7 @@
 
 | 폴더 | 내용 | 주소 |
 |---|---|---|
-| `rag` | RAG가 이루어지는 과정 (클릭해서 넘기는 8장면, 청크 사이즈와 k를 바꿔 볼 수 있음) | https://helloacorn.github.io/my_html_docs/rag/ |
+| `rag` | RAG가 답을 찾는 과정 (클릭해서 넘기는 8장면, 청크 사이즈와 k를 바꿔 볼 수 있음) | https://helloacorn.github.io/my_html_docs/rag/ |
 
 ## 티스토리에 넣기
 
@@ -35,4 +35,4 @@
 
 ## 글꼴
 
-`rag`에는 Galmuri(Lee Minseo)와 Pretendard(Kil Hyung-jin)에서 쓰인 글자만 추려 넣었습니다. 두 글꼴 모두 SIL Open Font License 1.1을 따릅니다.
+`rag`에는 Jua(Woowa Brothers)와 Pretendard(Kil Hyung-jin)에서 쓰인 글자만 추려 넣었습니다. 두 글꼴 모두 SIL Open Font License 1.1을 따릅니다.
