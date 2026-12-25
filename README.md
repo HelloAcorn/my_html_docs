@@ -6,7 +6,7 @@
 
 | 폴더 | 내용 | 주소 |
 |---|---|---|
-| `rag` | RAG가 이루어지는 과정 (클릭해서 넘기는 6장면) | https://helloacorn.github.io/my_html_docs/rag/ |
+| `rag` | RAG가 이루어지는 과정 (클릭해서 넘기는 8장면, 청크 사이즈와 k를 바꿔 볼 수 있음) | https://helloacorn.github.io/my_html_docs/rag/ |
 
 ## 티스토리에 넣기
 
